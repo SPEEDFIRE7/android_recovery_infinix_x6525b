@@ -1,0 +1,63 @@
+name: Upload Device Tree ZIP
+
+on:
+  workflow_dispatch:
+    inputs:
+      zip_url:
+        description: "Direct download URL of the device-tree ZIP"
+        required: true
+        type: string
+      target_branch:
+        description: "Branch to receive the extracted files"
+        required: true
+        default: "main"
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.target_branch }}
+          fetch-depth: 0
+
+      - name: Download and validate ZIP
+        env:
+          ZIP_URL: ${{ inputs.zip_url }}
+        run: |
+          set -euo pipefail
+          curl --fail --location --retry 3 "$ZIP_URL" --output /tmp/device-tree.zip
+          unzip -t /tmp/device-tree.zip
+          mkdir -p /tmp/device-tree
+          unzip -q /tmp/device-tree.zip -d /tmp/device-tree
+
+      - name: Copy extracted files into repository
+        run: |
+          set -euo pipefail
+          shopt -s dotglob nullglob
+          entries=(/tmp/device-tree/*)
+          if [ "${#entries[@]}" -eq 1 ] && [ -d "${entries[0]}" ]; then
+            cp -a "${entries[0]}"/. "$GITHUB_WORKSPACE"/
+          else
+            cp -a /tmp/device-tree/. "$GITHUB_WORKSPACE"/
+          fi
+
+      - name: Commit and push
+        env:
+          TARGET_BRANCH: ${{ inputs.target_branch }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No file changes to commit."
+            exit 0
+          fi
+          git commit -m "Upload generated Infinix X6525B recovery device tree"
+          git push origin "HEAD:$TARGET_BRANCH"
