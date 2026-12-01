@@ -81,7 +81,6 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/prebuilt/vendor/app/mcRegistry/40188311faf343488db888ad39496f9a.tlbin:vendor/app/mcRegistry/40188311faf343488db888ad39496f9a.tlbin \
     $(LOCAL_PATH)/prebuilt/vendor/app/mcRegistry/5020170115e016302017012521300000.drbin:vendor/app/mcRegistry/5020170115e016302017012521300000.drbin \
     $(LOCAL_PATH)/prebuilt/vendor/app/mcRegistry/5020170115e016302017012521300000.tlbin:vendor/app/mcRegistry/5020170115e016302017012521300000.tlbin \
-    $(LOCAL_PATH)/prebuilt/vendor/etc/selinux/vndservice_contexts:vendor/etc/selinux/vndservice_contexts \
     $(LOCAL_PATH)/prebuilt/vendor/firmware/aw87xxx_acf.bin:vendor/firmware/aw87xxx_acf.bin \
     $(LOCAL_PATH)/prebuilt/vendor/firmware/aw9610x_0.bin:vendor/firmware/aw9610x_0.bin \
     $(LOCAL_PATH)/prebuilt/vendor/firmware/hdl_firmware_inx.img:vendor/firmware/hdl_firmware_inx.img \
