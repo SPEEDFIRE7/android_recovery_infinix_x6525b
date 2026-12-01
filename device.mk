@@ -21,6 +21,13 @@ PRODUCT_PACKAGES += \
     android.hardware.boot@1.0-impl \
     android.hardware.boot@1.0-service
 
+# Vendor VINTF manifest fragments (installed via prebuilt_etc modules).
+PRODUCT_PACKAGES += \
+    x6525b_vintf_boot_1_1 \
+    x6525b_vintf_boot_1_2 \
+    x6525b_vintf_health_2_1 \
+    x6525b_vintf_vibrator_mtk
+
 PRODUCT_PACKAGES += \
     bootctrl.mt6765
 
@@ -78,10 +85,6 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/prebuilt/vendor/app/mcRegistry/5020170115e016302017012521300000.tlbin:vendor/app/mcRegistry/5020170115e016302017012521300000.tlbin \
     $(LOCAL_PATH)/prebuilt/vendor/etc/selinux/vendor_hwservice_contexts:vendor/etc/selinux/vendor_hwservice_contexts \
     $(LOCAL_PATH)/prebuilt/vendor/etc/selinux/vndservice_contexts:vendor/etc/selinux/vndservice_contexts \
-    $(LOCAL_PATH)/prebuilt/vendor/etc/vintf/manifest/android.hardware.boot@1.1.xml:vendor/etc/vintf/manifest/android.hardware.boot@1.1.xml \
-    $(LOCAL_PATH)/prebuilt/vendor/etc/vintf/manifest/android.hardware.boot@1.2.xml:vendor/etc/vintf/manifest/android.hardware.boot@1.2.xml \
-    $(LOCAL_PATH)/prebuilt/vendor/etc/vintf/manifest/android.hardware.health@2.1.xml:vendor/etc/vintf/manifest/android.hardware.health@2.1.xml \
-    $(LOCAL_PATH)/prebuilt/vendor/etc/vintf/manifest/vibrator-mtk-default.xml:vendor/etc/vintf/manifest/vibrator-mtk-default.xml \
     $(LOCAL_PATH)/prebuilt/vendor/firmware/aw87xxx_acf.bin:vendor/firmware/aw87xxx_acf.bin \
     $(LOCAL_PATH)/prebuilt/vendor/firmware/aw9610x_0.bin:vendor/firmware/aw9610x_0.bin \
     $(LOCAL_PATH)/prebuilt/vendor/firmware/hdl_firmware_inx.img:vendor/firmware/hdl_firmware_inx.img \
