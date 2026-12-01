@@ -7,8 +7,8 @@
 
 LOCAL_PATH := device/infinix/X6525B
 
-# Allow legacy prebuilt vendor VINTF files to be copied for this recovery build.
-BUILD_BROKEN_VINTF_PRODUCT_COPY_FILES := true
+# Use the prebuilt vendor VINTF manifest through the supported build variable.
+DEVICE_MANIFEST_FILE := $(LOCAL_PATH)/prebuilt/vendor/etc/vintf/manifest.xml
 # A/B
 AB_OTA_POSTINSTALL_CONFIG += \
     RUN_POSTINSTALL_system=true \
@@ -78,7 +78,6 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/prebuilt/vendor/app/mcRegistry/5020170115e016302017012521300000.tlbin:vendor/app/mcRegistry/5020170115e016302017012521300000.tlbin \
     $(LOCAL_PATH)/prebuilt/vendor/etc/selinux/vendor_hwservice_contexts:vendor/etc/selinux/vendor_hwservice_contexts \
     $(LOCAL_PATH)/prebuilt/vendor/etc/selinux/vndservice_contexts:vendor/etc/selinux/vndservice_contexts \
-    $(LOCAL_PATH)/prebuilt/vendor/etc/vintf/manifest.xml:vendor/etc/vintf/manifest.xml \
     $(LOCAL_PATH)/prebuilt/vendor/etc/vintf/manifest/android.hardware.boot@1.1.xml:vendor/etc/vintf/manifest/android.hardware.boot@1.1.xml \
     $(LOCAL_PATH)/prebuilt/vendor/etc/vintf/manifest/android.hardware.boot@1.2.xml:vendor/etc/vintf/manifest/android.hardware.boot@1.2.xml \
     $(LOCAL_PATH)/prebuilt/vendor/etc/vintf/manifest/android.hardware.health@2.1.xml:vendor/etc/vintf/manifest/android.hardware.health@2.1.xml \
