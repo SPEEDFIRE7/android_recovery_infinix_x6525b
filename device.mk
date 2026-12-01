@@ -56,7 +56,6 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/prebuilt/system/lib64/hw/android.hardware.boot@1.0-impl-1.2-mtkimpl.so:system/lib64/hw/android.hardware.boot@1.0-impl-1.2-mtkimpl.so \
     $(LOCAL_PATH)/prebuilt/system/lib64/hw/android.hardware.fastboot@1.0-impl-mock.so:system/lib64/hw/android.hardware.fastboot@1.0-impl-mock.so \
     $(LOCAL_PATH)/prebuilt/system/lib64/hw/android.hardware.health@2.0-impl-2.1.so:system/lib64/hw/android.hardware.health@2.0-impl-2.1.so \
-    $(LOCAL_PATH)/prebuilt/system/lib64/hw/android.hardware.health@2.0-impl-default.so:system/lib64/hw/android.hardware.health@2.0-impl-default.so \
     $(LOCAL_PATH)/prebuilt/vendor/app/mcRegistry/020f0000000000000000000000000000.drbin:vendor/app/mcRegistry/020f0000000000000000000000000000.drbin \
     $(LOCAL_PATH)/prebuilt/vendor/app/mcRegistry/020f0000000000000000000000000000.tlbin:vendor/app/mcRegistry/020f0000000000000000000000000000.tlbin \
     $(LOCAL_PATH)/prebuilt/vendor/app/mcRegistry/030c0000000000000000000000000000.drbin:vendor/app/mcRegistry/030c0000000000000000000000000000.drbin \
