@@ -23,8 +23,19 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
-          ref: ${{ inputs.target_branch }}
+          ref: main
           fetch-depth: 0
+
+      - name: Select or create target branch
+        env:
+          TARGET_BRANCH: ${{ inputs.target_branch }}
+        run: |
+          set -euo pipefail
+          if git ls-remote --exit-code --heads origin "$TARGET_BRANCH" >/dev/null 2>&1; then
+            git switch --track "origin/$TARGET_BRANCH"
+          else
+            git switch -c "$TARGET_BRANCH"
+          fi
 
       - name: Download and validate ZIP
         env:
