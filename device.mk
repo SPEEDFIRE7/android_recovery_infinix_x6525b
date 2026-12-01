@@ -53,7 +53,6 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/prebuilt/system/bin/mtk_plpath_utils:system/bin/mtk_plpath_utils \
     $(LOCAL_PATH)/prebuilt/system/bin/vendor.mediatek.hardware.keymaster_attestation@1.1-service:system/bin/vendor.mediatek.hardware.keymaster_attestation@1.1-service \
     $(LOCAL_PATH)/prebuilt/system/bin/vendor.trustonic.tee@1.1-service:system/bin/vendor.trustonic.tee@1.1-service \
-    $(LOCAL_PATH)/prebuilt/system/bin/vold_prepare_subdirs:system/bin/vold_prepare_subdirs \
     $(LOCAL_PATH)/prebuilt/system/lib64/hw/android.hardware.boot@1.0-impl-1.2-mtkimpl.so:system/lib64/hw/android.hardware.boot@1.0-impl-1.2-mtkimpl.so \
     $(LOCAL_PATH)/prebuilt/system/lib64/hw/android.hardware.fastboot@1.0-impl-mock.so:system/lib64/hw/android.hardware.fastboot@1.0-impl-mock.so \
     $(LOCAL_PATH)/prebuilt/system/lib64/hw/android.hardware.health@2.0-impl-2.1.so:system/lib64/hw/android.hardware.health@2.0-impl-2.1.so \
