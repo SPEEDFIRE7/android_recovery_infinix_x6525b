@@ -10,6 +10,8 @@ LOCAL_PATH := device/infinix/X6525B
 # Use the prebuilt vendor VINTF manifest through the supported build variable.
 DEVICE_MANIFEST_FILE := $(LOCAL_PATH)/prebuilt/vendor/etc/vintf/manifest.xml
 # A/B
+PRODUCT_PROPERTY_OVERRIDES += ro.twrp.vendor_boot=true
+
 AB_OTA_POSTINSTALL_CONFIG += \
     RUN_POSTINSTALL_system=true \
     POSTINSTALL_PATH_system=system/bin/otapreopt_script \
