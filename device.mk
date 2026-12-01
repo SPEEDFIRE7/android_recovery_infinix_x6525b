@@ -6,6 +6,9 @@
 #
 
 LOCAL_PATH := device/infinix/X6525B
+
+# Allow legacy prebuilt vendor VINTF files to be copied for this recovery build.
+BUILD_BROKEN_VINTF_PRODUCT_COPY_FILES := true
 # A/B
 AB_OTA_POSTINSTALL_CONFIG += \
     RUN_POSTINSTALL_system=true \
