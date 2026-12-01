@@ -7,3 +7,35 @@
 
 soong_namespace {
 }
+
+prebuilt_etc {
+    name: "x6525b_vintf_boot_1_1",
+    src: "prebuilt/vendor/etc/vintf/manifest/android.hardware.boot@1.1.xml",
+    filename: "android.hardware.boot@1.1.xml",
+    sub_dir: "vintf/manifest",
+    vendor: true,
+}
+
+prebuilt_etc {
+    name: "x6525b_vintf_boot_1_2",
+    src: "prebuilt/vendor/etc/vintf/manifest/android.hardware.boot@1.2.xml",
+    filename: "android.hardware.boot@1.2.xml",
+    sub_dir: "vintf/manifest",
+    vendor: true,
+}
+
+prebuilt_etc {
+    name: "x6525b_vintf_health_2_1",
+    src: "prebuilt/vendor/etc/vintf/manifest/android.hardware.health@2.1.xml",
+    filename: "android.hardware.health@2.1.xml",
+    sub_dir: "vintf/manifest",
+    vendor: true,
+}
+
+prebuilt_etc {
+    name: "x6525b_vintf_vibrator_mtk",
+    src: "prebuilt/vendor/etc/vintf/manifest/vibrator-mtk-default.xml",
+    filename: "vibrator-mtk-default.xml",
+    sub_dir: "vintf/manifest",
+    vendor: true,
+}
