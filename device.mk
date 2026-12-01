@@ -88,7 +88,6 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/prebuilt/vendor/firmware/novatek_ts_fw.bin:vendor/firmware/novatek_ts_fw.bin \
     $(LOCAL_PATH)/prebuilt/vendor/firmware/ovt_tcm_cap_limits.csv:vendor/firmware/ovt_tcm_cap_limits.csv \
     $(LOCAL_PATH)/prebuilt/vendor/lib64/android.hidl.allocator@1.0.so:vendor/lib64/android.hidl.allocator@1.0.so \
-    $(LOCAL_PATH)/prebuilt/vendor/lib64/hw/android.hardware.gatekeeper@1.0-impl.so:vendor/lib64/hw/android.hardware.gatekeeper@1.0-impl.so \
     $(LOCAL_PATH)/prebuilt/vendor/lib64/hw/gatekeeper.default.so:vendor/lib64/hw/gatekeeper.default.so \
     $(LOCAL_PATH)/prebuilt/vendor/lib64/hw/gatekeeper.trustonic.so:vendor/lib64/hw/gatekeeper.trustonic.so \
     $(LOCAL_PATH)/prebuilt/vendor/lib64/hw/kmsetkey.default.so:vendor/lib64/hw/kmsetkey.default.so \
